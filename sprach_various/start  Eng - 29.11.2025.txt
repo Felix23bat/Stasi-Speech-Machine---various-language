@@ -1,0 +1,22 @@
+Original author of the project — Tomáš Hetmer (2014). https://github.com/totoCZ/sprach
+Restored by Felix – 29.11.2025
+
+Launch on Windows: Run start.bat
+ In any browser enter:
+ http://localhost:8080/index.html
+ Enjoy. Python is required only to run the local server.
+ During installation, make sure to check "Add Python to PATH".
+
+If you are a Linux fan (MX23.6): Go to the project folder 
+
+cd '/media/admin/desktop/sprach/'//(your path may differ). 
+In terminal type: 
+python3 -m http.server 8080 
+Usually Python is preinstalled in Linux.
+ Then open the link above in any browser.
+
+If it doesn’t work: python3 -m http.server 8080 --bind 127.0.0.1 // (IPv4 localhost)
+ 
+ python3 -m http.server 8000 --bind ::1 // (IPv6 localhost)
+
+Open the displayed link in any browser.
